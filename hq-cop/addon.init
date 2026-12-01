@@ -1,0 +1,3 @@
+name: hq-cop
+platform: cop
+deps: hq-base
