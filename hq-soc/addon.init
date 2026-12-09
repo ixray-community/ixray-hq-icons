@@ -1,0 +1,3 @@
+name: hq-soc
+platform: soc
+deps: hq-base
