@@ -1,1 +1,2 @@
-name: IX-Ray HD Icons
+name: hq-base
+platform: [soc, cs, cop]
